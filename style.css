@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial;
+  text-align: center;
+  color: white;
+  background: #0a0a23 url("bg.gif") no-repeat center center/cover;
+}
+
+canvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+/* Envelope */
+.wrapper {
+  position: relative;
+  width: 260px;
+  height: 160px;
+  margin: 120px auto;
+}
+
+.envelope {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: pink;
+}
+
+.lid {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: #ff6b81;
+  transform-origin: top;
+  transition: 0.6s;
+}
+
+.lid.two {
+  transform: rotateX(90deg);
+}
+
+.wrapper.open .lid.one {
+  transform: rotateX(90deg);
+}
+
+.wrapper.open .lid.two {
+  transform: rotateX(0deg);
+}
+
+/* Letter */
+.letter {
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  background: white;
+  color: black;
+  top: 5%;
+  left: 5%;
+  padding: 15px;
+  overflow-y: auto;
+  transform: translateY(100%);
+  transition: 0.6s;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.wrapper.open .letter {
+  transform: translateY(0);
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Question */
+.question {
+  display: none;
+  margin-top: 20px;
+}
+
+/* Usagi GIF */
+#usagi {
+  position: fixed;
+  bottom: -200px;
+  right: 20px;
+  width: 150px;
+  transition: 1s;
+}
+
+#usagi.show {
+  bottom: 20px;
+}
+
+/* Center GIF */
+#loveGif {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 220px;
+  transform: translate(-50%, -50%);
+  display: none;
+}
+
+#loveGif.show {
+  display: block;
+}
